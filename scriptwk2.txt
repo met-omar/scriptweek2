@@ -1,0 +1,36 @@
+A = [['a','b','c','d'],
+    ['g','h','i'],
+    ['k','l','m']]
+B=['yehya','hamza','musa','ali']
+def omar(arr):
+    counter=0
+    try:
+        while True:
+            X=arr[counter]
+            counter+=1
+
+    except:
+            pass
+    return counter
+a=omar(B)
+print(type(a))
+print(a)
+
+def rsi(value):
+    if value<20:
+        print('buy stock')
+    elif value>80:
+        print('sell stock')
+    else:
+        print('wait')
+
+for i in A:
+    y=omar(i)
+    print(y)
+    rsi(y)
+from week2 import *
+import random
+
+while True:
+    r=random.randint(1,100)
+    rsi(r)
